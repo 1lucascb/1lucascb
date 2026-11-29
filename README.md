@@ -10,17 +10,18 @@ I also write about things I learn and build, particularly around AI agents and L
 
 <!-- CUSTOM_CONTENT_START -->
 ---
-**☕ Daily Engineering Digest - 2026-11-28** · `AI / LLM Research`
+**☕ Daily Engineering Digest - 2026-11-29** · `Hacker News`
 
-### AI / LLM Research Digest
+## Hacker News Digest: 2026-11-29
 
-Two papers address critical gaps in LLM evaluation and reasoning robustness.
+**Security Alert: Malicious GGUF Models**
+A significant supply chain attack is underway, with hidden malware embedded in LLM models distributed via Hugging Face. The incident has already compromised 2,400 victims, highlighting critical risks in third-party model repositories. Developers should verify model integrity and checksums before deployment.
+[Source: malspark.com](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
 
-| Paper | Key Finding |
-| :--- | :--- |
-| [Attack Policy Selection can Mislead Monitor Evaluators](https://arxiv.org/abs/2611.34934v1) | False negative rates for AI safety monitors vary drastically (0.5%–23.0%) based on how attack policies are generated. |
-| [Put the World Back: Timestamps Matter](https://arxiv.org/abs/2611.34848v1) | LLMs often ignore timestamps in time-series reasoning, relying on correlational shortcuts when inputs are pre-aligned. |
+**Infrastructure & Databases**
+*   **PocketBase Migration:** The project has officially moved off GitHub, sparking discussion on the future of open-source hosting and community governance. [Issue #7872](https://github.com/pocketbase/pocketbase/issues/7872)
+*   **PostgreSQL 19:** New details emerge on changes from PostgreSQL 18 to 19, relevant for upcoming database upgrades and performance tuning. [rishigoomar.com](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18)
 
-**Technical Takeaway:**
-When evaluating LLM safety or reasoning capabilities, standard benchmarks may provide false confidence. The monitor evaluation paper demonstrates that proxy-based attack generation can mask vulnerabilities, while the time-series study shows that high accuracy on ordered data does not prove the model is using temporal indices. Engineers should verify that evaluation protocols explicitly test for shortcut reliance and use diverse, non-optimized attack vectors to ensure robustness claims hold in deployment.
+**Technical Takeaway**
+The GGUF malware incident underscores the necessity of treating model files as executable code rather than static data. Implement strict provenance tracking and sandboxed inference environments to mitigate supply chain risks in AI pipelines.
 <!-- CUSTOM_CONTENT_END -->
