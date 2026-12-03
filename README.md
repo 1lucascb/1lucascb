@@ -14,4 +14,8 @@ I also write about things I learn and build, particularly around AI agents and L
   <img src="assets/projects.svg" alt="My Python packages" width="100%" />
 </p>
 
+<p align="center">
+  <img src="assets/languages.svg" alt="My GitHub languages" width="100%" />
+</p>
+
 <!-- CUSTOM_CONTENT_END -->
