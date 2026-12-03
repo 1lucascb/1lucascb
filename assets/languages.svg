@@ -34,7 +34,7 @@
     Based on repository source code
   </text>
 
-  <path d="M 175 191.0 L 175.000 71.000 A 120 120 0 1 1 107.566 290.260 Z" fill="#3572A5" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 107.566 290.260 A 120 120 0 0 1 129.598 79.921 Z" fill="#E34C26" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 129.598 79.921 A 120 120 0 0 1 160.547 71.874 Z" fill="#00ADD8" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 160.547 71.874 A 120 120 0 0 1 171.732 71.045 Z" fill="#663399" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 171.732 71.045 A 120 120 0 0 1 173.745 71.007 Z" fill="#8b949e" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 173.745 71.007 A 120 120 0 0 1 174.970 71.000 Z" fill="#89E051" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 174.970 71.000 A 120 120 0 0 1 175.000 71.000 Z" fill="#F1E05A" stroke="#0d1117" stroke-width="1"/>
+  <path d="M 175 191.0 L 175.000 71.000 A 120 120 0 1 1 105.300 288.682 Z" fill="#3572A5" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 105.300 288.682 A 120 120 0 0 1 129.988 79.762 Z" fill="#E34C26" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 129.988 79.762 A 120 120 0 0 1 160.677 71.858 Z" fill="#00ADD8" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 160.677 71.858 A 120 120 0 0 1 171.762 71.044 Z" fill="#663399" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 171.762 71.044 A 120 120 0 0 1 173.756 71.006 Z" fill="#8b949e" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 173.756 71.006 A 120 120 0 0 1 174.971 71.000 Z" fill="#89E051" stroke="#0d1117" stroke-width="1"/><path d="M 175 191.0 L 174.971 71.000 A 120 120 0 0 1 175.000 71.000 Z" fill="#F1E05A" stroke="#0d1117" stroke-width="1"/>
   
         <rect x="390" y="54"
               width="12" height="12" rx="3"
@@ -47,7 +47,7 @@
 
         <text x="850" y="65"
               class="percentage">
-            59.5%
+            59.9%
         </text>
         
         <rect x="390" y="90"
@@ -61,7 +61,7 @@
 
         <text x="850" y="101"
               class="percentage">
-            34.3%
+            34.0%
         </text>
         
         <rect x="390" y="126"
@@ -75,7 +75,7 @@
 
         <text x="850" y="137"
               class="percentage">
-            4.3%
+            4.2%
         </text>
         
         <rect x="390" y="162"
