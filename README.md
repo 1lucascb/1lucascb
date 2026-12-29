@@ -1,12 +1,12 @@
 # Hey, I'm Lucas 👋
 
-I'm a **Back-End Software Engineer** focused on building reliable, scalable systems and understanding the engineering principles behind them.
+I'm an **AI Engineer with a strong Back-End Engineering background**, focused on building reliable, scalable AI-powered applications and understanding the engineering principles behind them.
 
-My primary technologies are **Python, Go, and Java**. I've worked across backend architecture, API development, distributed systems, databases, messaging, cloud infrastructure, and AI-powered applications.
+My work combines **LLM-based systems, AI agents, tool integration, and backend architecture**, with an emphasis on making AI applications practical, reliable, and production-ready.
 
-My main interests include **system design, distributed systems, performance engineering, cloud infrastructure, and LLM-based systems**.
+My primary technologies are **Python, Go, and Java**. I have experience with distributed systems, API development, databases, messaging, cloud infrastructure, and AI application development.
 
-I also write about things I learn and build, particularly around AI agents and LLM-powered architectures, on my [personal website](https://ptfl.lcb936.com/).
+My main interests include **AI engineering, agent architectures, LLM evaluation, system design, distributed systems, and cloud infrastructure**.
 
 <!-- CUSTOM_CONTENT_START -->
 
